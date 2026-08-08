@@ -1,0 +1,6 @@
+{
+  "name": "SYNAPSE — AI Social & Intelligence Graph",
+  "description": "Enterprise-grade AI-powered social networking platform combining Linear precision, Apple aesthetics, Discord community agility, and Gemini AI intelligence.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
